@@ -164,6 +164,16 @@ python3 tools/build_language_data.py --input /tmp/data --output src/SuggestWords
 * جست‌وجو خطی روی فرهنگ است (مناسب چند هزار کلمه). برای فهرست‌های بزرگ‌تر، درخت پیشوندی (Trie) بهتر است.
 * برنامه فقط نوار پیشنهاد را شبیه‌سازی می‌کند؛ جایگزینی خودکار (auto-correct) انجام نمی‌دهد.
 
+## عیب‌یابی
+
+| نشانه | علت و راه‌حل |
+|---|---|
+| خطای `MSB3644` / «Reference assemblies for .NETFramework,Version=v4.8 were not found» | بستهٔ «.NET Framework 4.8 targeting pack» را در نصب‌کنندهٔ ویژوال استودیو (بخش .NET desktop development) فعال کنید، یا به `src/SuggestWords/SuggestWords.vbproj` این خط را اضافه کنید: `<PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />` |
+| خطای `NETSDK1045` («The current .NET SDK does not support…») | از ویژوال استودیو ۲۰۲۲ یا .NET SDK 8 به بالا استفاده کنید. |
+| متن فارسی در بعضی فایل‌ها به‌صورت `?` دیده می‌شود | فایل‌های `.vb` این مخزن با UTF-8 و BOM ذخیره شده‌اند؛ اگر فایلی را با ویرایشگر دیگری ذخیره کردید، دوباره با UTF-8 (BOM) ذخیره کنید. |
+| پنجره باز نمی‌شود / خطای نصب | .NET Framework 4.8 روی ویندوز ۱۰ و ۱۱ از پیش نصب است؛ در ویندوز ۸.۱ نصب آن لازم است. |
+| پیشنهادها با تایپ هماهنگ نیستند | دکمهٔ زبان (EN/FA) را چک کنید؛ فرهنگ هر زبان جداست. |
+
 ## مجوز
 
 کد برنامه با مجوز MIT منتشر شده است (فایل [LICENSE](LICENSE)). مجوز داده‌های زبانی جداست:

@@ -96,6 +96,7 @@ Public Partial Class MainForm
         If _internal Then Return
         If _engine Is Nothing Then Return
         If _chips.Count = 0 Then Return
+        If _lstCandidates Is Nothing Then Return
 
         Dim prefix As String = String.Empty
         Dim previous As String = String.Empty
