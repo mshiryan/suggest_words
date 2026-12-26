@@ -1,0 +1,26 @@
+# فایل‌های ساخت و ابزار
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.tlog
+*.binlog
+
+# ویژوال استودیو
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vbproj.user
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# ویندوز
+Thumbs.db
+desktop.ini
+
+# پایتون (اسکریپت ساخت داده‌ها)
+__pycache__/
+*.pyc
