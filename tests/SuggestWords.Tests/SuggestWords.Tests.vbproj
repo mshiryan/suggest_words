@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>SuggestWords.Tests</RootNamespace>
+    <AssemblyName>SuggestWords.Tests</AssemblyName>
+    <StartupObject>SuggestWords.Tests.EngineTests</StartupObject>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SuggestWords\SuggestWords.vbproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>SuggestWords</RootNamespace>
+    <AssemblyName>SuggestWords</AssemblyName>
+    <StartupObject>SuggestWords.Program</StartupObject>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <LangVersion>latest</LangVersion>
+
+    <AssemblyTitle>Word Suggestion Simulator</AssemblyTitle>
+    <Product>Word Suggestion Simulator</Product>
+    <Description>Mobile keyboard word-suggestion bar simulator for English and Persian (VB.NET / WinForms)</Description>
+    <Version>1.0.0</Version>
+    <Company>suggest_words</Company>
+    <Copyright>MIT</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+
+</Project>
